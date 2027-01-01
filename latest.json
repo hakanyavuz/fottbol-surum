@@ -1,0 +1,19 @@
+{
+  "id": 506954122,
+  "tag_name": "v1.0.15",
+  "name": "FOTTBOL v1.0.15 (Otomatik Derleme)",
+  "body": "- Yeni bildirimler: yıldızladığınız maçlarda ve favori takımınızın maçlarında kadrolar açıklanınca, maç başlayınca ve devre arasında da haber alabilirsiniz. Devre arası kapalı gelir; her bildirim Ayarlar'dan ayrı ayrı açılıp kapatılır (Android).\n- Milli takımlar Türkçe yazılıyor ve Türkçe aranıyor: Belgium yerine Belçika. Yazılışını iki kaynaktan doğruladığımız 131 oyuncunun adı da düzeldi.\n- \"Risk Kalkanı\" uyarısı kaldırıldı. Uyarı Türkiye, İtalya ve Fransa liglerini şikeye açık gösteriyordu; yaklaşık 10 bin maçta denedik, doğru çıkmadı. Bu liglerde güven ve önerilen miktar artık düşürülmüyor.\n- Tahminler artık son üç sezona bakıyor. Yeni ayar, denediğimiz 12.766 maçta eskisinden biraz daha isabetli çıktı.\n",
+  "published_at": "2027-01-01T22:05:09Z",
+  "html_url": "https://github.com/hakanyavuz/fottbol-surum",
+  "assets": [
+    {
+      "name": "FOTTBOL_v1.0.15.apk",
+      "browser_download_url": "https://raw.githubusercontent.com/hakanyavuz/fottbol-surum/main/FOTTBOL_v1.0.15.apk"
+    },
+    {
+      "name": "FOTTBOL_Windows_v1.0.15.zip",
+      "browser_download_url": "https://raw.githubusercontent.com/hakanyavuz/fottbol-surum/main/FOTTBOL_Windows_v1.0.15.zip",
+      "signature": "rtJ/oJLY+nk+is5hDamaWw9Q8OzHIIuBVqPKs+Hm8P1zk+b0uUjc+79mdrMf880Rfzxgl8Pghq0yxr+eYNZoAg=="
+    }
+  ]
+}
